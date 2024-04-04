@@ -11,10 +11,10 @@ public class Client {
 		ProjectService projectService = new ProjectService();
 		IssueService issueService = new IssueService();
 
-		Project project = new Project("CPSC 210 Bugs", "Felix");
+		Project project = new Project("CPSC 210 Bugs", "Alice");
 		projectService.addProject(project);
 
-		Issue issue = new Issue("Bug in Singleton lecture lab", project, "Firas");
+		Issue issue = new Issue("Bug in Singleton lecture lab", project, "Bob");
 		issueService.addIssue(issue);
 
 		// IF WE HAD A SINGLETON, BOTH PRINT STATEMENTS WOULD PRINT THE SAME CONTENT
