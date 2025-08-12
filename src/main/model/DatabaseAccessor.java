@@ -7,15 +7,23 @@ import java.util.UUID;
 // Represents a component that has access to a (simulated) database
 public class DatabaseAccessor {
 
+    private static DatabaseAccessor instance;
     private List<Entity> entities;
 
     private String id;
 
     // EFFECTS: creates a DatabaseAccessor object with a random ID and empty list
     // of entities
-    public DatabaseAccessor() {
+    private DatabaseAccessor() {
         this.id = UUID.randomUUID().toString(); // create random ID
         this.entities = new ArrayList<>();
+    }
+
+    public static DatabaseAccessor getInstance() {
+        if (instance == null) {
+            instance = new DatabaseAccessor();
+        }
+        return instance;
     }
 
     // MODIFIES: this

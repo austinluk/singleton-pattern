@@ -7,7 +7,7 @@ public class IssueService {
 
     // EFFECTS: creates an instance of the IssueService
     public IssueService() {
-        this.databaseAccessor = new DatabaseAccessor();
+        this.databaseAccessor = DatabaseAccessor.getInstance();
     }
 
     // MODIFIES: databaseAccessor
